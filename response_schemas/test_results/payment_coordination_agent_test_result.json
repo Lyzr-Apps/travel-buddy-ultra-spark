@@ -1,0 +1,32 @@
+{
+  "agent_name": "Payment Coordination Agent",
+  "agent_id": "69882fdc4d38027fdf45ed00",
+  "test_message": "Process payment for delivery order: Package delivery from NYC to Boston, agreed price $55, delivery date March 15th.",
+  "expected_purpose": "Processes payments, calculates fees and earnings, generates transaction confirmations",
+  "timestamp": "2026-02-08T06:42:34.744217",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "transaction_id": "TD-20240609-0001",
+      "payment_breakdown": {
+        "total_amount": 55.0,
+        "delivery_fee": 55.0,
+        "platform_fee": 8.25,
+        "traveler_earnings": 46.75
+      },
+      "payment_status": "pending",
+      "requester_summary": "Your payment of $55.00 for the package delivery from NYC to Boston (delivery date: March 15th) is being processed. This covers the delivery fee and platform commission. A detailed receipt will be available once payment is completed.",
+      "traveler_summary": "You will earn $46.75 for delivering the package from NYC to Boston on March 15th. This amount reflects the $55.00 delivery fee minus a 15% platform commission ($8.25).",
+      "payment_method": "To be selected by requester",
+      "expected_payout_date": "2024-03-16",
+      "receipt_url": ""
+    },
+    "metadata": {
+      "agent_name": "Payment Coordination Agent",
+      "timestamp": "2024-06-09T14:45:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"transaction_id\": \"TD-20240609-0001\",\n    \"payment_breakdown\": {\n      \"total_amount\": 55.00,\n      \"delivery_fee\": 55.00,\n      \"platform_fee\": 8.25,\n      \"traveler_earnings\": 46.75\n    },\n    \"payment_status\": \"pending\",\n    \"requester_summary\": \"Your payment of $55.00 for the package delivery from NYC to Boston (delivery date: March 15th) is being processed. This covers the delivery fee and platform commission. A detailed receipt will be available once payment is completed.\",\n    \"traveler_summary\": \"You will earn $46.75 for delivering the package from NYC to Boston on March 15th. This amount reflects the $55.00 delivery fee minus a 15% platform commission ($8.25).\",\n    \"payment_method\": \"To be selected by requester\",\n    \"expected_payout_date\": \"2024-03-16\",\n    \"receipt_url\": \"\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Payment Coordination Agent\",\n    \"timestamp\": \"2024-06-09T14:45:00Z\"\n  }\n}"
+}

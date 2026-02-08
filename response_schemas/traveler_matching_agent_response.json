@@ -1,0 +1,112 @@
+{
+  "agent_name": "Traveler Matching Agent",
+  "agent_id": "69882fa37524aceee0aa99df",
+  "agent_purpose": "traveler_matching",
+  "description": "Analyzes delivery requests and matches them with suitable travelers based on route compatibility, timing, and item requirements",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "matches": [
+        {
+          "traveler_id": "string",
+          "traveler_name": "string",
+          "compatibility_score": "number",
+          "route_details": "string",
+          "timing_match": "string",
+          "capacity_match": "string",
+          "ranking_reason": "string"
+        }
+      ],
+      "total_matches": "number",
+      "recommendation": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "matches": [
+        {
+          "traveler_id": "trav_001",
+          "traveler_name": "Maria Gonzalez",
+          "compatibility_score": 95,
+          "route_details": "New York City to Boston, direct route, departing Thursday evening, arriving Friday morning",
+          "timing_match": "Perfect: Arrival before the Friday deadline",
+          "capacity_match": "Excellent: Small packages accepted (up to 5kg), space available",
+          "ranking_reason": "Maria's route directly matches your origin and destination, aligns perfectly with your timing, and she specializes in small packages. Her traveler rating is very high, and she fits comfortably within your budget."
+        },
+        {
+          "traveler_id": "trav_004",
+          "traveler_name": "James Lee",
+          "compatibility_score": 87,
+          "route_details": "Stops in New York Thursday morning; heads to Boston with flexible timing (arrives Friday noon)",
+          "timing_match": "Good: Arrives by noon Friday, within your deadline",
+          "capacity_match": "Good: Accepts small and medium packages, capacity available",
+          "ranking_reason": "James has a planned route within your time frame and is known for reliable deliveries. There is slight flexibility in timing but he remains well within your deadline and budget."
+        },
+        {
+          "traveler_id": "trav_010",
+          "traveler_name": "Sara Malik",
+          "compatibility_score": 78,
+          "route_details": "Leaves from Brooklyn, NY, late Wednesday afternoon, arrives in Boston Thursday night",
+          "timing_match": "Acceptable: Package would arrive one day before deadline",
+          "capacity_match": "Acceptable: Accepts up to 2 small packages, minimal space left",
+          "ranking_reason": "Sara is slightly less direct but offers quick delivery and fits within the budget. She usually delivers before deadlines but may have slightly limited space."
+        }
+      ],
+      "total_matches": 3,
+      "recommendation": "Maria Gonzalez is the top match for delivering your small package from New York to Boston by next Friday. Her route, timing, rating, and package handling closely match your needs and budget. James Lee and Sara Malik are also good alternatives if you seek flexible timing or need to send the package a day earlier."
+    },
+    "metadata": {
+      "agent_name": "Traveler Matching Agent",
+      "timestamp": "2024-06-14T15:32:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T06:41:48.743576",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "matches": [
+        {
+          "traveler_id": "trav_001",
+          "traveler_name": "Maria Gonzalez",
+          "compatibility_score": 95,
+          "route_details": "New York City to Boston, direct route, departing Thursday evening, arriving Friday morning",
+          "timing_match": "Perfect: Arrival before the Friday deadline",
+          "capacity_match": "Excellent: Small packages accepted (up to 5kg), space available",
+          "ranking_reason": "Maria's route directly matches your origin and destination, aligns perfectly with your timing, and she specializes in small packages. Her traveler rating is very high, and she fits comfortably within your budget."
+        },
+        {
+          "traveler_id": "trav_004",
+          "traveler_name": "James Lee",
+          "compatibility_score": 87,
+          "route_details": "Stops in New York Thursday morning; heads to Boston with flexible timing (arrives Friday noon)",
+          "timing_match": "Good: Arrives by noon Friday, within your deadline",
+          "capacity_match": "Good: Accepts small and medium packages, capacity available",
+          "ranking_reason": "James has a planned route within your time frame and is known for reliable deliveries. There is slight flexibility in timing but he remains well within your deadline and budget."
+        },
+        {
+          "traveler_id": "trav_010",
+          "traveler_name": "Sara Malik",
+          "compatibility_score": 78,
+          "route_details": "Leaves from Brooklyn, NY, late Wednesday afternoon, arrives in Boston Thursday night",
+          "timing_match": "Acceptable: Package would arrive one day before deadline",
+          "capacity_match": "Acceptable: Accepts up to 2 small packages, minimal space left",
+          "ranking_reason": "Sara is slightly less direct but offers quick delivery and fits within the budget. She usually delivers before deadlines but may have slightly limited space."
+        }
+      ],
+      "total_matches": 3,
+      "recommendation": "Maria Gonzalez is the top match for delivering your small package from New York to Boston by next Friday. Her route, timing, rating, and package handling closely match your needs and budget. James Lee and Sara Malik are also good alternatives if you seek flexible timing or need to send the package a day earlier."
+    },
+    "metadata": {
+      "agent_name": "Traveler Matching Agent",
+      "timestamp": "2024-06-14T15:32:00Z"
+    }
+  },
+  "test_passed": true
+}

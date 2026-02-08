@@ -1,0 +1,76 @@
+{
+  "agent_name": "Payment Coordination Agent",
+  "agent_id": "69882fdc4d38027fdf45ed00",
+  "agent_purpose": "payment_processing",
+  "description": "Processes payments, calculates fees and earnings, generates transaction confirmations and summaries",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "transaction_id": "string",
+      "payment_breakdown": {
+        "total_amount": "number",
+        "delivery_fee": "number",
+        "platform_fee": "number",
+        "traveler_earnings": "number"
+      },
+      "payment_status": "string",
+      "requester_summary": "string",
+      "traveler_summary": "string",
+      "payment_method": "string",
+      "expected_payout_date": "string",
+      "receipt_url": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "transaction_id": "TD-20240609-0001",
+      "payment_breakdown": {
+        "total_amount": 55.0,
+        "delivery_fee": 55.0,
+        "platform_fee": 8.25,
+        "traveler_earnings": 46.75
+      },
+      "payment_status": "pending",
+      "requester_summary": "Your payment of $55.00 for the package delivery from NYC to Boston (delivery date: March 15th) is being processed. This covers the delivery fee and platform commission. A detailed receipt will be available once payment is completed.",
+      "traveler_summary": "You will earn $46.75 for delivering the package from NYC to Boston on March 15th. This amount reflects the $55.00 delivery fee minus a 15% platform commission ($8.25).",
+      "payment_method": "To be selected by requester",
+      "expected_payout_date": "2024-03-16",
+      "receipt_url": ""
+    },
+    "metadata": {
+      "agent_name": "Payment Coordination Agent",
+      "timestamp": "2024-06-09T14:45:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T06:42:34.744670",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "transaction_id": "TD-20240609-0001",
+      "payment_breakdown": {
+        "total_amount": 55.0,
+        "delivery_fee": 55.0,
+        "platform_fee": 8.25,
+        "traveler_earnings": 46.75
+      },
+      "payment_status": "pending",
+      "requester_summary": "Your payment of $55.00 for the package delivery from NYC to Boston (delivery date: March 15th) is being processed. This covers the delivery fee and platform commission. A detailed receipt will be available once payment is completed.",
+      "traveler_summary": "You will earn $46.75 for delivering the package from NYC to Boston on March 15th. This amount reflects the $55.00 delivery fee minus a 15% platform commission ($8.25).",
+      "payment_method": "To be selected by requester",
+      "expected_payout_date": "2024-03-16",
+      "receipt_url": ""
+    },
+    "metadata": {
+      "agent_name": "Payment Coordination Agent",
+      "timestamp": "2024-06-09T14:45:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,42 @@
+{
+  "workflow_name": "TravelDeliver - Peer-to-Peer Travel Delivery Network",
+  "workflow_type": "Multiple Independent Agents",
+  "created_at": "2026-02-08",
+  "agents": [
+    {
+      "agent_id": "69882fa37524aceee0aa99df",
+      "name": "Traveler Matching Agent",
+      "type": "Independent",
+      "trigger": "Find Travelers on Request Screen",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "response_schema": "response_schemas/traveler_matching_agent_response.json"
+    },
+    {
+      "agent_id": "69882fbcab8c2b0ff025870a",
+      "name": "Communication Agent",
+      "type": "Independent",
+      "trigger": "Send Message in Chat Interface",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "response_schema": "response_schemas/communication_agent_response.json"
+    },
+    {
+      "agent_id": "69882fdc4d38027fdf45ed00",
+      "name": "Payment Coordination Agent",
+      "type": "Independent",
+      "trigger": "Confirm & Pay on Payment Screen",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "response_schema": "response_schemas/payment_coordination_agent_response.json"
+    }
+  ],
+  "total_agents": 3,
+  "workflow_file": "workflow.json"
+}

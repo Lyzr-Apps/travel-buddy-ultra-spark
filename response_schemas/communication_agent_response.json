@@ -1,0 +1,74 @@
+{
+  "agent_name": "Communication Agent",
+  "agent_id": "69882fbcab8c2b0ff025870a",
+  "agent_purpose": "communication_facilitation",
+  "description": "Facilitates conversations between requesters and travelers, suggests negotiation points and helps draft delivery agreements",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "suggested_message": "string",
+      "negotiation_points": [
+        "string"
+      ],
+      "delivery_terms": {
+        "pickup_details": "string",
+        "dropoff_details": "string",
+        "fee_structure": "string",
+        "special_instructions": "string",
+        "liability_notes": "string"
+      },
+      "conversation_tips": [
+        "string"
+      ],
+      "next_steps": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "suggested_message": "Hello! I'm interested in your delivery request. I'll be traveling along your route and would be happy to help transport your item. Could we discuss the details, including pickup/dropoff locations, timing, and compensation?",
+      "negotiation_points": [
+        "Delivery fee amount and payment method (cash, digital transfer, or platform payment)",
+        "Exact pickup location and available time window",
+        "Exact dropoff location and preferred delivery time",
+        "Item description, dimensions, and weight",
+        "Special handling requirements (fragile, temperature-sensitive, etc.)",
+        "Communication frequency during transit",
+        "Insurance coverage and liability agreement",
+        "Contingency plans for delays or issues"
+      ],
+      "delivery_terms": {
+        "pickup_details": "Specify exact address, landmark, and 2-3 hour time window for pickup. Include contact person's name and phone number.",
+        "dropoff_details": "Specify exact address, landmark, and preferred delivery timeframe. Confirm recipient availability and provide their contact information.",
+        "fee_structure": "Agree on total delivery fee, payment timing (upfront deposit + balance on delivery), and method. Consider platform fees if applicable.",
+        "special_instructions": "Document any specific handling requirements, packaging standards, and photo documentation needs at pickup and delivery.",
+        "liability_notes": "Clarify maximum liability amount, insurance coverage, and procedures for damaged or lost items. Both parties should acknowledge item condition at pickup."
+      },
+      "conversation_tips": [
+        "Start with a friendly introduction and express genuine interest",
+        "Ask open-ended questions to understand the full scope of the request",
+        "Be transparent about your travel schedule and any limitations",
+        "Propose fair pricing based on distance, item characteristics, and effort required",
+        "Confirm all details in writing before agreeing to the delivery",
+        "Set clear expectations about communication during the journey",
+        "Be respectful and professional throughout negotiations"
+      ],
+      "next_steps": "Once both parties agree on terms, draft a simple written agreement outlining all key points discussed. Exchange contact information, confirm pickup time, and establish a communication plan for transit updates."
+    },
+    "metadata": {
+      "agent_name": "Communication Agent",
+      "timestamp": "2025-01-09T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T06:42:21.722775",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"suggested_message\": \"Hi! Thank you for your interest in delivering my package. I really appreciate your quote of $60. I'm working with a budget of $50 for this delivery. Would you be open to discussing this rate? I'm flexible on pickup/dropoff timing and can accommodate your schedule to make it as convenient as possible for you. Looking forward to hearing from you!\",\n    \"negotiation_points\": [\n      \"Emphasize flexibility on pickup and dropoff timing to add value\",\n      \"Highlight any ways you can make the delivery more convenient (accessible pickup location, ready-to-go packaging, etc.)\",\n      \"Consider offering to cover specific costs like packaging materials or insurance\",\n      \"Be respectful of the traveler's time and effort\",\n      \"Find middle ground - perhaps $55 could work for both parties\",\n      \"Discuss package size, weight, and fragility to ensure fair pricing\"\n    ],\n    \"delivery_terms\": {\n      \"pickup_details\": \"Confirm exact pickup address, available time windows, and any access instructions (building codes, parking availability)\",\n      \"dropoff_details\": \"Provide precise dropoff location, recipient contact information, and preferred delivery timeframe\",\n      \"fee_structure\": \"Negotiate final amount between $50-$60, clarify payment method (through platform recommended), and confirm when payment will be released\",\n      \"special_instructions\": \"Specify any handling requirements, packaging condition verification, and photo confirmation at pickup/dropoff\",\n      \"liability_notes\": \"Discuss insurance options, declare package value, and clarify responsibility for damage or loss during transit\"\n    },\n    \"conversation_tips\": [\n      \"Start with appreciation and positive tone\",\n      \"Be honest about your budget constraints without undervaluing their service\",\n      \"Offer something in return (flexibility, convenience, future deliveries)\",\n      \"Ask open-ended questions to understand their pricing rationale\",\n      \"Show you're a reliable and considerate requester\",\n      \"Be prepared to meet somewhere in the middle\"\n    ],\n    \"next_steps\": \"Wait for the traveler's response. If they decline $50, consider: 1) Meeting at $55 as a compromise, 2) Asking what would make $50 work for them (timing, convenience factors), or 3) Respectfully accepting their $60 rate if it's firm and within reason for your delivery needs.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Communication Agent\",\n    \"timestamp\": \"2025-01-14T10:30:00Z\"\n  }\n}\n```"
+  },
+  "test_passed": false
+}

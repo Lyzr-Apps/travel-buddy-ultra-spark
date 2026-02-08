@@ -1,0 +1,61 @@
+{
+  "workflow_name": "TravelDeliver - Peer-to-Peer Travel Delivery Network",
+  "workflow_type": "Multiple Independent Agents",
+  "description": "Connects users who need items delivered with travelers passing through their area, creating a peer-to-peer delivery marketplace",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "traveler_matching_agent",
+      "type": "Agent",
+      "label": "Traveler Matching Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69882fa37524aceee0aa99df",
+      "trigger": "Find Travelers on Request Screen"
+    },
+    {
+      "id": "communication_agent",
+      "type": "Agent",
+      "label": "Communication Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69882fbcab8c2b0ff025870a",
+      "trigger": "Send Message in Chat Interface"
+    },
+    {
+      "id": "payment_coordination_agent",
+      "type": "Agent",
+      "label": "Payment Coordination Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69882fdc4d38027fdf45ed00",
+      "trigger": "Confirm & Pay on Payment Screen"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Completion",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "traveler_matching_agent"
+    },
+    {
+      "source": "traveler_matching_agent",
+      "target": "communication_agent"
+    },
+    {
+      "source": "communication_agent",
+      "target": "payment_coordination_agent"
+    },
+    {
+      "source": "payment_coordination_agent",
+      "target": "output_node"
+    }
+  ]
+}
